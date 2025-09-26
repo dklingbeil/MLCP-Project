@@ -1,0 +1,7 @@
+.DS_Store
+/customer_data/
+/data/
+/lightning_logs/
+/mlpc2025/
+/wandb/
+/results/
